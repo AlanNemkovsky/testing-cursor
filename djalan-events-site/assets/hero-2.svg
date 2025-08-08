@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1100">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#0e141d"/>
+      <stop offset="1" stop-color="#121a26"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="1100" fill="url(#g)"/>
+  <g opacity="0.30">
+    <circle cx="240" cy="260" r="280" fill="#7c5cff"/>
+    <circle cx="1360" cy="200" r="240" fill="#00e5b0"/>
+  </g>
+  <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" fill="#a6b0c3" font-family="Inter, system-ui, Arial" font-size="64">DJ / venue image</text>
+</svg>

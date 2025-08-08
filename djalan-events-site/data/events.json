@@ -1,0 +1,48 @@
+{
+  "events": [
+    {
+      "id": "vegas-2025-08-08",
+      "title": "Marquee Dayclub — Summer Session",
+      "date": "2025-08-08",
+      "city": "Las Vegas, USA",
+      "venue": "Marquee Dayclub, The Cosmopolitan",
+      "artists": ["DJ Alan"],
+      "tickets": "https://example.com/tickets/marquee-aug-8",
+      "banner": "/assets/sample-marquee.svg",
+      "more": "/events.html#vegas-2025-08-08"
+    },
+    {
+      "id": "san-diego-2025-08-08",
+      "title": "OCPC – San Diego Persian Party",
+      "date": "2025-08-08",
+      "city": "San Diego, USA",
+      "venue": "Lair Nightclub",
+      "artists": ["DJ Alan"],
+      "tickets": "https://www.tickettailor.com/",
+      "banner": "/assets/sample-sandiego.svg",
+      "more": "/events.html#san-diego-2025-08-08"
+    },
+    {
+      "id": "toronto-2025-09-06",
+      "title": "Radio Javan Party — Toronto",
+      "date": "2025-09-06",
+      "city": "Toronto, Canada",
+      "venue": "Noir Inside Rebel",
+      "artists": ["DJ Alan"],
+      "tickets": "https://rj.app/",
+      "banner": "/assets/sample-toronto.svg",
+      "more": "/events.html#toronto-2025-09-06"
+    },
+    {
+      "id": "vip-2025-10-10",
+      "title": "VIP Social — Autumn Edition",
+      "date": "2025-10-10",
+      "city": "Ljubljana, Slovenia",
+      "venue": "La Milonguita Hall",
+      "artists": ["Guest DJ"],
+      "tickets": "https://example.com/tickets/vip-autumn",
+      "banner": "/assets/sample-ljubljana.svg",
+      "more": "/events.html#vip-2025-10-10"
+    }
+  ]
+}
