@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Djalan Events — Unforgettable Nights. World‑Class DJs.</title>
+    <meta name="description" content="Djalan Events — premium social dance and nightlife events. Discover upcoming dates, artists, and tickets." />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/styles/main.css" />
+    <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"/>
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav container">
+        <a class="brand" href="/index.html">
+          <span class="brand-mark">D</span>
+          <span class="brand-name">Djalan Events</span>
+        </a>
+        <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-links">
+          <li><a href="/index.html#events">Events</a></li>
+          <li><a href="/about.html">About</a></li>
+          <li><a href="/contact.html">Contact</a></li>
+          <li class="hide-mobile"><a class="btn btn-primary" href="/events.html">Get tickets</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-inner">
+          <div class="hero-copy">
+            <h1>Unforgettable nights. <span class="accent">World‑class DJs.</span></h1>
+            <p>Experience high‑energy socials and premium club nights designed for dancers. Carefully curated music. Stunning venues. Zero compromises.</p>
+            <div class="hero-ctas">
+              <a class="btn btn-primary" href="#events">See upcoming events</a>
+              <a class="btn btn-ghost" href="#newsletter">Get notified</a>
+            </div>
+            <div class="hero-stats">
+              <div><strong id="stat-events">—</strong><span>events</span></div>
+              <div><strong id="stat-cities">—</strong><span>cities</span></div>
+              <div><strong id="stat-artists">—</strong><span>guest DJs</span></div>
+            </div>
+          </div>
+          <div class="hero-media">
+            <div class="media-card">
+              <img src="/assets/hero-1.svg" alt="Dance floor crowd under lights" />
+              <div class="media-badge">Curated sound</div>
+            </div>
+            <div class="media-card second">
+              <img src="/assets/hero-2.svg" alt="DJ performing" />
+              <div class="media-badge">Premium venues</div>
+            </div>
+          </div>
+        </div>
+        <div class="bg-blur"></div>
+      </section>
+
+      <section id="events" class="section">
+        <div class="container">
+          <div class="section-head">
+            <h2>Upcoming events</h2>
+            <a class="link" href="/events.html">View all</a>
+          </div>
+          <div id="events-grid" class="cards-grid">
+            <!-- Populated by JS from data/events.json -->
+          </div>
+        </div>
+      </section>
+
+      <section class="section features">
+        <div class="container features-grid">
+          <div class="feature">
+            <div class="icon">🎧</div>
+            <h3>Only the good stuff</h3>
+            <p>Top‑tier sound and music programming for social dancers and music lovers alike.</p>
+          </div>
+          <div class="feature">
+            <div class="icon">🏛️</div>
+            <h3>Remarkable venues</h3>
+            <p>Hardwood floors, natural light, atmospheric nights. Spaces you want to be in.</p>
+          </div>
+          <div class="feature">
+            <div class="icon">💫</div>
+            <h3>Designed for flow</h3>
+            <p>From check‑in to last tanda — smooth operations, clear info, zero friction.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="newsletter" class="section newsletter">
+        <div class="container newsletter-inner">
+          <div>
+            <h2>Join the list</h2>
+            <p>Monthly drop with fresh dates, early‑bird tickets and artist reveals. No spam.</p>
+          </div>
+          <form class="newsletter-form" action="#" method="post" onsubmit="window.subscribe(event)">
+            <label class="sr-only" for="email">Email</label>
+            <input id="email" name="email" type="email" placeholder="your@email.com" required />
+            <button class="btn btn-primary" type="submit">Subscribe</button>
+          </form>
+          <p class="form-hint">We respect your privacy. Unsubscribe anytime.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <a class="brand" href="/index.html">
+            <span class="brand-mark">D</span>
+            <span class="brand-name">Djalan Events</span>
+          </a>
+          <p class="muted">Social dance and nightlife events. Designed for joy.</p>
+        </div>
+        <nav class="footer-nav">
+          <a href="/events.html">Events</a>
+          <a href="/about.html">About</a>
+          <a href="/contact.html">Contact</a>
+          <a href="#" onclick="window.scrollTo({top:0,behavior:'smooth'})">Back to top</a>
+        </nav>
+        <div class="footer-legal">
+          <span>© <span id="year"></span> Djalan Events</span>
+          <a href="#">Privacy</a>
+          <a href="#">Cookies</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="/scripts/main.js" defer></script>
+  </body>
+</html>

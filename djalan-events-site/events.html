@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Events — Djalan Events</title>
+    <meta name="description" content="Explore all upcoming Djalan Events dates, locations, and tickets." />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/styles/main.css" />
+    <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"/>
+  </head>
+  <body class="page">
+    <header class="site-header">
+      <nav class="nav container">
+        <a class="brand" href="/index.html">
+          <span class="brand-mark">D</span>
+          <span class="brand-name">Djalan Events</span>
+        </a>
+        <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-links">
+          <li><a aria-current="page" href="/events.html">Events</a></li>
+          <li><a href="/about.html">About</a></li>
+          <li><a href="/contact.html">Contact</a></li>
+          <li class="hide-mobile"><a class="btn btn-primary" href="#tickets">Get tickets</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <div class="container">
+          <h1>All events</h1>
+          <p class="muted">Dates, venues and tickets. Updated regularly.</p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="filters">
+            <input id="q" class="input" placeholder="Search city, venue, artist…" oninput="window.filterEvents()" />
+            <select id="month" class="input" onchange="window.filterEvents()">
+              <option value="">Any month</option>
+            </select>
+            <select id="city" class="input" onchange="window.filterEvents()">
+              <option value="">Any city</option>
+            </select>
+          </div>
+          <div id="events-list" class="list"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <a class="brand" href="/index.html">
+            <span class="brand-mark">D</span>
+            <span class="brand-name">Djalan Events</span>
+          </a>
+          <p class="muted">Social dance and nightlife events. Designed for joy.</p>
+        </div>
+        <nav class="footer-nav">
+          <a href="/events.html">Events</a>
+          <a href="/about.html">About</a>
+          <a href="/contact.html">Contact</a>
+        </nav>
+        <div class="footer-legal">
+          <span>© <span id="year"></span> Djalan Events</span>
+          <a href="#">Privacy</a>
+          <a href="#">Cookies</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="/scripts/main.js" defer></script>
+  </body>
+</html>
